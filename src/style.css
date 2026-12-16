@@ -183,7 +183,7 @@ input[type="file"]::file-selector-button:hover {
   padding: 0 0.35em;
   color: var(--on-highlight);
   background: var(--highlight);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
 }
 
 #preview[data-draggable] {
@@ -254,7 +254,7 @@ input[type="file"]::file-selector-button:hover {
   color: var(--text);
   background: transparent;
   border: 2px solid var(--border-strong);
-  border-radius: var(--radius);
+  border-radius: var(--radius-sm);
   cursor: pointer;
   transition: border-color 150ms ease;
 }
@@ -419,7 +419,7 @@ input[type="file"]::file-selector-button:hover {
   padding: var(--space-1) var(--space-2);
   border-left: 3px solid var(--border-strong);
   background: var(--surface-2);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
 }
 
 .bitGroup code {
@@ -590,7 +590,7 @@ input[type="file"]::file-selector-button:hover {
   height: 0.75rem;
   background: linear-gradient(90deg, var(--swatch-dark) 50%, var(--swatch-light) 50%);
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
 }
 
 .markerSwatch {
@@ -601,7 +601,7 @@ input[type="file"]::file-selector-button:hover {
   color: var(--ink);
   background: var(--white);
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
 }
 
 .markerSwatch svg {
