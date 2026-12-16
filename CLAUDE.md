@@ -9,6 +9,7 @@
 - Don't add comments unless absolutely needed to explain unexpected behaviour or code.
 - Always handle every error case.
 - Use conventional commits, lowercase `type: imperative summary`. Each commit adds exactly one feature or fixes exactly one bug.
+- Commit and push straight to `main`. No branches or pull requests, unless I ask for one.
 - The information in README.md must always be up to date and follow the shared README structure: title, why, features, project specific sections, how to get or run it, then "Any issues?" and "Buy me a coffee".
 - Write all text casually in first person, as me sharing something I made or found. Not a manual, not marketing copy. Be honest about what is untested or unknown.
 - Never use em dashes. Rewrite the sentence, or use a comma, colon or parentheses instead.
