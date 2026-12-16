@@ -116,7 +116,7 @@ figcaption a:hover {
   font-weight: 600;
   color: var(--on-primary-fill);
   background: var(--primary-fill);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius);
   transform: translateY(-200%);
 }
 
@@ -199,7 +199,7 @@ hr {
   color: var(--on-primary-fill);
   background: var(--primary-fill);
   border: 2px solid transparent;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius);
   cursor: pointer;
   transition: filter 150ms ease;
 }
@@ -341,7 +341,7 @@ input[type="radio"] {
   padding: var(--space-1);
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius);
 }
 
 .theme-picker button {
@@ -352,7 +352,7 @@ input[type="radio"] {
   color: var(--text-muted);
   background: none;
   border: 0;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
