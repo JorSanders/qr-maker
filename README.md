@@ -74,11 +74,11 @@ what the spec recommends, which is the smallest border that still reads back in 
 
 ## Run
 
-Serve the folder with any static server, for example:
-
 ```bash
-python3 -m http.server 5173
+npm run dev
 ```
+
+Then open http://localhost:6704. It is just `python3 -m http.server`, any static server works.
 
 Hosted on GitHub Pages straight from the `main` branch, root folder, no workflow and no
 build step (Settings > Pages > Source: Deploy from a branch, `main`, `/`). `CNAME` holds
